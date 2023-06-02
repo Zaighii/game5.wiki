@@ -33,7 +33,9 @@ There is a background within the game as well as the options to restart once the
 
 
 
-Potential Improvements:
+
+
+POTENTIAL IMPROVEMENTS:
 
 Varied Swimming Animations: To enhance the visual appeal and bring Nemo's movements to life, the game could incorporate multiple images that symbolize Nemo swimming. By seamlessly transitioning between these images, the animation would create a more realistic and engaging representation of Nemo's underwater journey.
 
